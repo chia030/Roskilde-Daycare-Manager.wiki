@@ -1,4 +1,4 @@
-Simple Java Swing GUI application meant to facilitate the management of a daycare.
+Roskilde Daycare Management System is a simple Java Swing GUI application meant to facilitate the management of a daycare.
 The application supports 2 types of users: administrator and daycare worker.
 
 Use Case Diagram for the system:
